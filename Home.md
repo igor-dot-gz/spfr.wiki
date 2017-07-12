@@ -10,8 +10,9 @@ When you open it, it will ask you which language you want to use the program wit
 ### [`totals.py`](https://github.com/igor-dot-gz/spfr/blob/master/final/totals.py)
 ***
 ### People to give it to:
-* Mr Coronil
-* Ms Martinez
-* Ms Gueydan
-* Ms Crudden
-* Ms Hassani
+* Mr Coronil  
+* Ms Martinez  
+* Ms Gueydan  
+* Ms Crudden  
+* Ms Hassani  
+* Ms Silson  
